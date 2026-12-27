@@ -1,0 +1,4 @@
+https://github.com/calebyung/NLP-10-K-10-Q-Alpha-Research
+https://github.com/calebyung/Mechanisms-of-Action-MoA-Prediction
+https://github.com/calebyung/JPX-Tokyo-Stock-Exchange-Prediction
+https://github.com/calebyung/Optiver-Realized-Volatility-Prediction

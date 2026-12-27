@@ -1,0 +1,67 @@
+---
+config:
+  lineHops: false
+---
+%%{init: {"theme": "base", "lineHops": false, "flowchart": {"curve": "natural", "nodeSpacing": 75, "rankSpacing": 55, "padding": 16}, "themeVariables": {"background": "#ffffff", "mainBkg": "#ffffff", "secondBkg": "#ffffff", "tertiaryBkg": "#ffffff", "clusterBkg": "#ffffff", "clusterBorder": "#bdbdbd", "primaryColor": "#64b5f6", "primaryTextColor": "#000000", "primaryBorderColor": "#1565c0", "secondaryColor": "#64b5f6", "tertiaryColor": "#64b5f6", "lineColor": "#9e9e9e", "textColor": "#000000", "nodeTextColor": "#000000", "titleColor": "#000000", "subGraphTitleColor": "#000000", "edgeLabelBackground": "#81c784"}, "themeCSS": "svg { background: #ffffff !important; } .cluster rect { fill: #ffffff !important; }"}}%%
+flowchart LR
+  subgraph core[" "]
+    direction TD
+    entry((entry))
+    search((search))
+    draft((draft))
+    replyNode((reply))
+    exceptionNode((exception))
+    endNode((end))
+
+    capExceed["exceeded max steps"]
+    exExhausted["exhausted context"]
+    hasDraft["has existing draft"]
+    noDraft["no existing draft"]
+
+    entry -->|relevant| search
+    entry -->|irrelevant| endNode
+
+    search -->|search| search
+    search -->|draft| draft
+    search -->|no relevant context| exceptionNode
+    search --> capExceed
+    search --> exExhausted
+    capExceed --> hasDraft
+    capExceed --> noDraft
+    exExhausted --> hasDraft
+    exExhausted --> noDraft
+    hasDraft --> replyNode
+    noDraft --> exceptionNode
+
+    draft -->|search| search
+    draft -->|draft| draft
+    draft -->|reply| replyNode
+    draft -->|no relevant context| exceptionNode
+    draft --> capExceed
+
+    replyNode --> endNode
+    exceptionNode --> endNode
+  end
+
+  subgraph legend["Legend"]
+    direction TD
+    legNode((node))
+    legDecision["Decision-model based condition"]
+    legRule["Rule based condition"]
+  end
+
+  core ~~~ legend
+
+  classDef graphNode fill:#64b5f6,stroke:#1565c0,color:#000000,stroke-width:2px
+  classDef decisionLeg fill:#81c784,stroke:#388e3c,color:#000000,stroke-width:2px
+  classDef ruleLeg fill:#fff176,stroke:#fbc02d,color:#000000,stroke-width:2px
+
+  class entry,search,draft,replyNode,exceptionNode,endNode,legNode graphNode
+  class legDecision decisionLeg
+  class capExceed,exExhausted,hasDraft,noDraft,legRule ruleLeg
+
+  style core fill:#ffffff,stroke:#ffffff,color:#000000
+  style legend fill:#ffffff,stroke:#bdbdbd,color:#000000
+
+  linkStyle 0,1,2,3,4,13,14,15,16 stroke:#2e7d32,stroke-width:2px,color:#000000
+  linkStyle 5,6,7,8,9,10,11,12,17,18,19 stroke:#9e9e9e,stroke-width:2px,color:#000000

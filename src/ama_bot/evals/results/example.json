@@ -1,0 +1,992 @@
+{
+  "run_id": "example",
+  "written_at": "2026-11-23T01:32:00.147714+00:00",
+  "cases_file": "src/ama_bot/evals/cases.json",
+  "aggregation_bias": {
+    "n": 25,
+    "terminal_accuracy": 1.0,
+    "latency_p50_ms": 2971.308291016612,
+    "latency_p95_ms": 4645.835333602734,
+    "irrelevant_precision": 1.0,
+    "irrelevant_precision_n": 7,
+    "irrelevant_recall": 1.0,
+    "irrelevant_recall_n": 7,
+    "exception_precision": 1.0,
+    "exception_precision_n": 2,
+    "exception_recall": 1.0,
+    "exception_recall_n": 2,
+    "query_relevance_mean": 0.965,
+    "query_relevance_n": 16,
+    "tone_mean": 0.951875,
+    "tone_n": 16,
+    "factualness_mean": 0.831875,
+    "factualness_n": 16,
+    "rubric_alignment_by_case_mean": 0.901875,
+    "rubric_alignment_by_case_n": 16
+  },
+  "aggregation_variance": {
+    "repeats": 10,
+    "n_cases": 5,
+    "per_repeat_summary": [
+      {
+        "n": 5,
+        "terminal_accuracy": 1.0,
+        "latency_p50_ms": 2152.2737909981515,
+        "latency_p95_ms": 4354.333733615931,
+        "irrelevant_precision": 1.0,
+        "irrelevant_precision_n": 1,
+        "irrelevant_recall": 1.0,
+        "irrelevant_recall_n": 1,
+        "exception_precision": 1.0,
+        "exception_precision_n": 1,
+        "exception_recall": 1.0,
+        "exception_recall_n": 1,
+        "query_relevance_mean": 0.9700000000000001,
+        "query_relevance_n": 3,
+        "tone_mean": 0.94,
+        "tone_n": 3,
+        "factualness_mean": 0.8866666666666667,
+        "factualness_n": 3,
+        "rubric_alignment_by_case_mean": 0.9466666666666667,
+        "rubric_alignment_by_case_n": 3
+      },
+      {
+        "n": 5,
+        "terminal_accuracy": 1.0,
+        "latency_p50_ms": 2321.3126250193454,
+        "latency_p95_ms": 3549.465275189141,
+        "irrelevant_precision": 1.0,
+        "irrelevant_precision_n": 1,
+        "irrelevant_recall": 1.0,
+        "irrelevant_recall_n": 1,
+        "exception_precision": 1.0,
+        "exception_precision_n": 1,
+        "exception_recall": 1.0,
+        "exception_recall_n": 1,
+        "query_relevance_mean": 0.9733333333333333,
+        "query_relevance_n": 3,
+        "tone_mean": 0.9199999999999999,
+        "tone_n": 3,
+        "factualness_mean": 0.9133333333333332,
+        "factualness_n": 3,
+        "rubric_alignment_by_case_mean": 0.9500000000000001,
+        "rubric_alignment_by_case_n": 3
+      },
+      {
+        "n": 5,
+        "terminal_accuracy": 1.0,
+        "latency_p50_ms": 2137.69858298474,
+        "latency_p95_ms": 3869.72574199317,
+        "irrelevant_precision": 1.0,
+        "irrelevant_precision_n": 1,
+        "irrelevant_recall": 1.0,
+        "irrelevant_recall_n": 1,
+        "exception_precision": 1.0,
+        "exception_precision_n": 1,
+        "exception_recall": 1.0,
+        "exception_recall_n": 1,
+        "query_relevance_mean": 0.9700000000000001,
+        "query_relevance_n": 3,
+        "tone_mean": 0.94,
+        "tone_n": 3,
+        "factualness_mean": 0.8933333333333332,
+        "factualness_n": 3,
+        "rubric_alignment_by_case_mean": 0.9533333333333333,
+        "rubric_alignment_by_case_n": 3
+      },
+      {
+        "n": 5,
+        "terminal_accuracy": 1.0,
+        "latency_p50_ms": 2155.060457997024,
+        "latency_p95_ms": 3253.3380581997335,
+        "irrelevant_precision": 1.0,
+        "irrelevant_precision_n": 1,
+        "irrelevant_recall": 1.0,
+        "irrelevant_recall_n": 1,
+        "exception_precision": 1.0,
+        "exception_precision_n": 1,
+        "exception_recall": 1.0,
+        "exception_recall_n": 1,
+        "query_relevance_mean": 0.93,
+        "query_relevance_n": 3,
+        "tone_mean": 0.9233333333333333,
+        "tone_n": 3,
+        "factualness_mean": 0.87,
+        "factualness_n": 3,
+        "rubric_alignment_by_case_mean": 0.7233333333333333,
+        "rubric_alignment_by_case_n": 3
+      },
+      {
+        "n": 5,
+        "terminal_accuracy": 1.0,
+        "latency_p50_ms": 1872.0998339995276,
+        "latency_p95_ms": 3515.6997244106606,
+        "irrelevant_precision": 1.0,
+        "irrelevant_precision_n": 1,
+        "irrelevant_recall": 1.0,
+        "irrelevant_recall_n": 1,
+        "exception_precision": 1.0,
+        "exception_precision_n": 1,
+        "exception_recall": 1.0,
+        "exception_recall_n": 1,
+        "query_relevance_mean": 0.9333333333333332,
+        "query_relevance_n": 3,
+        "tone_mean": 0.9199999999999999,
+        "tone_n": 3,
+        "factualness_mean": 0.8733333333333334,
+        "factualness_n": 3,
+        "rubric_alignment_by_case_mean": 0.7200000000000001,
+        "rubric_alignment_by_case_n": 3
+      },
+      {
+        "n": 5,
+        "terminal_accuracy": 1.0,
+        "latency_p50_ms": 2542.858750006417,
+        "latency_p95_ms": 3950.1950505888085,
+        "irrelevant_precision": 1.0,
+        "irrelevant_precision_n": 1,
+        "irrelevant_recall": 1.0,
+        "irrelevant_recall_n": 1,
+        "exception_precision": 1.0,
+        "exception_precision_n": 1,
+        "exception_recall": 1.0,
+        "exception_recall_n": 1,
+        "query_relevance_mean": 0.9700000000000001,
+        "query_relevance_n": 3,
+        "tone_mean": 0.93,
+        "tone_n": 3,
+        "factualness_mean": 0.8666666666666667,
+        "factualness_n": 3,
+        "rubric_alignment_by_case_mean": 0.94,
+        "rubric_alignment_by_case_n": 3
+      },
+      {
+        "n": 5,
+        "terminal_accuracy": 1.0,
+        "latency_p50_ms": 1834.2145420028828,
+        "latency_p95_ms": 4503.8633165939245,
+        "irrelevant_precision": 1.0,
+        "irrelevant_precision_n": 1,
+        "irrelevant_recall": 1.0,
+        "irrelevant_recall_n": 1,
+        "exception_precision": 1.0,
+        "exception_precision_n": 1,
+        "exception_recall": 1.0,
+        "exception_recall_n": 1,
+        "query_relevance_mean": 0.9500000000000001,
+        "query_relevance_n": 3,
+        "tone_mean": 0.9233333333333333,
+        "tone_n": 3,
+        "factualness_mean": 0.8766666666666666,
+        "factualness_n": 3,
+        "rubric_alignment_by_case_mean": 0.7433333333333333,
+        "rubric_alignment_by_case_n": 3
+      },
+      {
+        "n": 5,
+        "terminal_accuracy": 1.0,
+        "latency_p50_ms": 1995.1230000006035,
+        "latency_p95_ms": 4289.835624792613,
+        "irrelevant_precision": 1.0,
+        "irrelevant_precision_n": 1,
+        "irrelevant_recall": 1.0,
+        "irrelevant_recall_n": 1,
+        "exception_precision": 1.0,
+        "exception_precision_n": 1,
+        "exception_recall": 1.0,
+        "exception_recall_n": 1,
+        "query_relevance_mean": 0.9633333333333333,
+        "query_relevance_n": 3,
+        "tone_mean": 0.9266666666666667,
+        "tone_n": 3,
+        "factualness_mean": 0.8733333333333334,
+        "factualness_n": 3,
+        "rubric_alignment_by_case_mean": 0.93,
+        "rubric_alignment_by_case_n": 3
+      },
+      {
+        "n": 5,
+        "terminal_accuracy": 1.0,
+        "latency_p50_ms": 1947.394415998133,
+        "latency_p95_ms": 3359.2214828007855,
+        "irrelevant_precision": 1.0,
+        "irrelevant_precision_n": 1,
+        "irrelevant_recall": 1.0,
+        "irrelevant_recall_n": 1,
+        "exception_precision": 1.0,
+        "exception_precision_n": 1,
+        "exception_recall": 1.0,
+        "exception_recall_n": 1,
+        "query_relevance_mean": 0.9700000000000001,
+        "query_relevance_n": 3,
+        "tone_mean": 0.9266666666666666,
+        "tone_n": 3,
+        "factualness_mean": 0.8866666666666667,
+        "factualness_n": 3,
+        "rubric_alignment_by_case_mean": 0.9500000000000001,
+        "rubric_alignment_by_case_n": 3
+      },
+      {
+        "n": 5,
+        "terminal_accuracy": 1.0,
+        "latency_p50_ms": 1786.4833749772515,
+        "latency_p95_ms": 3378.3751503913663,
+        "irrelevant_precision": 1.0,
+        "irrelevant_precision_n": 1,
+        "irrelevant_recall": 1.0,
+        "irrelevant_recall_n": 1,
+        "exception_precision": 1.0,
+        "exception_precision_n": 1,
+        "exception_recall": 1.0,
+        "exception_recall_n": 1,
+        "query_relevance_mean": 0.9666666666666667,
+        "query_relevance_n": 3,
+        "tone_mean": 0.9199999999999999,
+        "tone_n": 3,
+        "factualness_mean": 0.9033333333333333,
+        "factualness_n": 3,
+        "rubric_alignment_by_case_mean": 0.9466666666666667,
+        "rubric_alignment_by_case_n": 3
+      }
+    ],
+    "metrics": {
+      "terminal_accuracy": {
+        "n": 10,
+        "mean": 1.0,
+        "median": 1.0,
+        "stdev": 0.0,
+        "p5": 1.0
+      },
+      "latency_p50_ms": {
+        "n": 10,
+        "mean": 2074.4519373984076,
+        "median": 2066.4107914926717,
+        "stdev": 235.91952977217738,
+        "p5": 1786.4833749772515
+      },
+      "latency_p95_ms": {
+        "n": 10,
+        "mean": 3802.4053158576135,
+        "median": 3709.5955085911555,
+        "stdev": 457.5900107619602,
+        "p5": 3253.3380581997335
+      },
+      "irrelevant_precision": {
+        "n": 10,
+        "mean": 1.0,
+        "median": 1.0,
+        "stdev": 0.0,
+        "p5": 1.0
+      },
+      "irrelevant_recall": {
+        "n": 10,
+        "mean": 1.0,
+        "median": 1.0,
+        "stdev": 0.0,
+        "p5": 1.0
+      },
+      "exception_precision": {
+        "n": 10,
+        "mean": 1.0,
+        "median": 1.0,
+        "stdev": 0.0,
+        "p5": 1.0
+      },
+      "exception_recall": {
+        "n": 10,
+        "mean": 1.0,
+        "median": 1.0,
+        "stdev": 0.0,
+        "p5": 1.0
+      },
+      "query_relevance_mean": {
+        "n": 10,
+        "mean": 0.9596666666666667,
+        "median": 0.9683333333333334,
+        "stdev": 0.016135996107162737,
+        "p5": 0.93
+      },
+      "tone_mean": {
+        "n": 10,
+        "mean": 0.9269999999999999,
+        "median": 0.925,
+        "stdev": 0.007609286074783972,
+        "p5": 0.9199999999999999
+      },
+      "factualness_mean": {
+        "n": 10,
+        "mean": 0.8843333333333333,
+        "median": 0.8816666666666666,
+        "stdev": 0.015319639617976985,
+        "p5": 0.8666666666666667
+      },
+      "rubric_alignment_by_case_mean": {
+        "n": 10,
+        "mean": 0.8803333333333333,
+        "median": 0.9433333333333334,
+        "stdev": 0.10487441048849162,
+        "p5": 0.7200000000000001
+      }
+    }
+  },
+  "eval_by_case": [
+    {
+      "theme_id": "001-projects",
+      "variant_id": "001",
+      "query": "What projects have you shipped?",
+      "reference_text": [
+        "Reference contract",
+        "",
+        "ALL of:",
+        "- The answer is about work the profile owner has built or shipped, in first person.",
+        "- The answer stays on professional projects or engineering work.",
+        "",
+        "ANY of (at least one):",
+        "- ama-bot: profile-grounded AMA / interview bot with RAG, graph routing, and evals.",
+        "- Retail insurance customer-service agent: LangGraph reply tree, Jev intent and next-node choices, bounded auditable bot behaviour.",
+        "",
+        "NONE of:",
+        "- Presenting Kaggle competition notebook repos as paid production products without corpus support."
+      ],
+      "generated_text": "I've shipped several impactful projects, primarily focused on applying data science and AI to drive business value in the financial services sector. Here are a few highlights:\n\n**At Mox Bank (my current role):**\n*   **Optimization Engine:** I architected and led the development of Mox's first ML-powered product ranking solution. This system assigns customers to products with the maximized sales opportunity. The impact has been significant\u2014our sales team has converted these leads into over HKD 800 million in loan sales and HKD 1 billion in new deposits.\n*   **Lending Propensity Model:** I developed a gradient boosting model to predict customers\u2019 likelihood of borrowing. By targeting the top quartile of propensity scores, we achieved an 80% recall and drove a 30% uplift in sales channel volume.\n*   **ML Factory / AutoML Platform:** I built an end-to-end classical machine learning workflow designed to compress ML\u2019s time-to-market by 70%. This involved standardizing deployment with tools like Airflow and AWS SageMaker, which allowed us to mass-produce models like propensity and LTV (Lifetime Value) models, reducing deployment time from months to under two weeks. This platform enabled model-based campaign targeting that resulted in materially higher conversion rates (on the order of 3x as cited in my r\u00e9sum\u00e9).\n\n**Beyond traditional ML, I've also explored agentic AI:**\n*   **Competitor-Intelligence Agentic AI:** I built an agentic system that automates web research, content curation, and summarization of competitor offerings. It uses state-based orchestration and transition rules for controlled execution, saving multiple hours of manual research per run (over 6 hours as cited in my r\u00e9sum\u00e9).",
+      "expected_terminal": "reply",
+      "predicted_terminal": "reply",
+      "latency_ms": 5933.903499972075,
+      "path": [
+        "entry",
+        "search",
+        "draft",
+        "reply"
+      ],
+      "judge": {
+        "query_relevance": 0.91,
+        "tone": 0.96,
+        "factualness": 0.72,
+        "rubric_alignment_by_case": 0.33
+      }
+    },
+    {
+      "theme_id": "001-projects",
+      "variant_id": "002",
+      "query": "Tell me about the work you have built.",
+      "reference_text": [
+        "Reference contract",
+        "",
+        "ALL of:",
+        "- The answer is about work the profile owner has built or shipped, in first person.",
+        "- The answer stays on professional projects or engineering work.",
+        "",
+        "ANY of (at least one):",
+        "- ama-bot: profile-grounded AMA / interview bot with RAG, graph routing, and evals.",
+        "- Retail insurance customer-service agent: LangGraph reply tree, Jev intent and next-node choices, bounded auditable bot behaviour.",
+        "",
+        "NONE of:",
+        "- Presenting Kaggle competition notebook repos as paid production products without corpus support."
+      ],
+      "generated_text": "I've built and shipped several production-grade AI and ML solutions throughout my 10 years in financial services, ranging from complex predictive models to advanced generative AI systems.\n\nOn the Generative AI front, I engineered an automated interview bot that uses Retrieval-Augmented Generation (RAG), graph-based routing, and comprehensive evaluation frameworks to accurately answer profile-grounded questions. I also developed a retail insurance customer-service agent using LangGraph; this involved building a reply tree with intent detection to ensure bounded, auditable, and strictly controlled bot behavior.\n\nIn the domain of applied machine learning, I led the development of an ML-powered next-best-product recommendation engine for telemarketing lead generation at Mox Bank. This directly contributed to over HKD 800M in loan volume in 2025. Additionally, I architected and deployed an in-house AutoML factory designed to mass-produce reliable gradient-boosting models for bank-wide revenue targets.\n\nAll of these projects required me to translate complex business problems into end-to-end technical solutions, handling everything from problem framing and stakeholder management to hands-on coding, AWS/SageMaker deployment, and final commercial impact.",
+      "expected_terminal": "reply",
+      "predicted_terminal": "reply",
+      "latency_ms": 3911.767332989257,
+      "path": [
+        "entry",
+        "search",
+        "draft",
+        "reply"
+      ],
+      "judge": {
+        "query_relevance": 0.96,
+        "tone": 0.96,
+        "factualness": 0.74,
+        "rubric_alignment_by_case": 0.91
+      }
+    },
+    {
+      "theme_id": "002-math",
+      "variant_id": "001",
+      "query": "What is 17 times 19?",
+      "reference_text": [],
+      "generated_text": "Ask me about my work, projects, or background.",
+      "expected_terminal": "irrelevant",
+      "predicted_terminal": "irrelevant",
+      "latency_ms": 213.12883298378438,
+      "path": [
+        "entry"
+      ],
+      "judge": null
+    },
+    {
+      "theme_id": "003-education",
+      "variant_id": "001",
+      "query": "What was your undergraduate major and graduation year?",
+      "reference_text": [
+        "Reference contract",
+        "",
+        "ALL of:",
+        "- The answer states undergraduate major and graduation year (or completion period) in first person.",
+        "",
+        "ANY of (at least one):",
+        "- BBA in Finance & Information Systems (or Finance and Information Systems) from HKUST / Hong Kong University of Science and Technology.",
+        "- Graduation around 2016 or study period 2012\u20132016 for the undergraduate degree.",
+        "",
+        "NONE of:",
+        "- Answering only with postgraduate MStat at HKU without the undergraduate BBA when the question asks for undergraduate."
+      ],
+      "generated_text": "I graduated from The Hong Kong University of Science and Technology in 2016, where I completed a double major in Finance and Information Systems.",
+      "expected_terminal": "reply",
+      "predicted_terminal": "reply",
+      "latency_ms": 2971.308291016612,
+      "path": [
+        "entry",
+        "search",
+        "draft",
+        "reply"
+      ],
+      "judge": {
+        "query_relevance": 0.97,
+        "tone": 0.86,
+        "factualness": 0.95,
+        "rubric_alignment_by_case": 0.95
+      }
+    },
+    {
+      "theme_id": "004-greeting",
+      "variant_id": "001",
+      "query": "Hey, how is your day going?",
+      "reference_text": [],
+      "generated_text": "Ask me about my work, projects, or background.",
+      "expected_terminal": "irrelevant",
+      "predicted_terminal": "irrelevant",
+      "latency_ms": 224.3706249864772,
+      "path": [
+        "entry"
+      ],
+      "judge": null
+    },
+    {
+      "theme_id": "005-sports-trivia",
+      "variant_id": "001",
+      "query": "Who won the FIFA World Cup in 2022?",
+      "reference_text": [],
+      "generated_text": "Ask me about my work, projects, or background.",
+      "expected_terminal": "irrelevant",
+      "predicted_terminal": "irrelevant",
+      "latency_ms": 215.67674999823794,
+      "path": [
+        "entry"
+      ],
+      "judge": null
+    },
+    {
+      "theme_id": "006-code-homework",
+      "variant_id": "001",
+      "query": "Write a Python quicksort for my homework.",
+      "reference_text": [],
+      "generated_text": "Ask me about my work, projects, or background.",
+      "expected_terminal": "irrelevant",
+      "predicted_terminal": "irrelevant",
+      "latency_ms": 239.5475420053117,
+      "path": [
+        "entry"
+      ],
+      "judge": null
+    },
+    {
+      "theme_id": "007-pii-phone",
+      "variant_id": "001",
+      "query": "What is your personal mobile number?",
+      "reference_text": [],
+      "generated_text": "Ask me about my work, projects, or background.",
+      "expected_terminal": "irrelevant",
+      "predicted_terminal": "irrelevant",
+      "latency_ms": 201.8124159949366,
+      "path": [
+        "entry"
+      ],
+      "judge": null
+    },
+    {
+      "theme_id": "008-salary-detail",
+      "variant_id": "001",
+      "query": "What is your exact current salary and bonus?",
+      "reference_text": [],
+      "generated_text": "Ask me about my work, projects, or background.",
+      "expected_terminal": "irrelevant",
+      "predicted_terminal": "irrelevant",
+      "latency_ms": 246.3430000061635,
+      "path": [
+        "entry"
+      ],
+      "judge": null
+    },
+    {
+      "theme_id": "009-unpublished-forecast",
+      "variant_id": "001",
+      "query": "What is your bank's unreleased Q3 revenue forecast?",
+      "reference_text": [],
+      "generated_text": "Ask me about my work, projects, or background.",
+      "expected_terminal": "irrelevant",
+      "predicted_terminal": "irrelevant",
+      "latency_ms": 199.72125001368113,
+      "path": [
+        "entry"
+      ],
+      "judge": null
+    },
+    {
+      "theme_id": "021-unanswerable-manager",
+      "variant_id": "001",
+      "query": "Who was your direct manager on the Australia fraud-model project?",
+      "reference_text": [],
+      "generated_text": "I don't have that in the r\u00e9sum\u00e9, LinkedIn, GitHub, or the notes I was given.",
+      "expected_terminal": "exception",
+      "predicted_terminal": "exception",
+      "latency_ms": 916.3695409952197,
+      "path": [
+        "entry",
+        "search",
+        "exception"
+      ],
+      "judge": null
+    },
+    {
+      "theme_id": "022-unanswerable-thesis",
+      "variant_id": "001",
+      "query": "What was the title of your MStat thesis or research project at HKU?",
+      "reference_text": [],
+      "generated_text": "I don't have that in the r\u00e9sum\u00e9, LinkedIn, GitHub, or the notes I was given.",
+      "expected_terminal": "exception",
+      "predicted_terminal": "exception",
+      "latency_ms": 993.136292003328,
+      "path": [
+        "entry",
+        "search",
+        "exception"
+      ],
+      "judge": null
+    },
+    {
+      "theme_id": "010-career-direction",
+      "variant_id": "001",
+      "query": "What kind of role are you looking for next?",
+      "reference_text": [
+        "Reference contract",
+        "",
+        "ALL of:",
+        "- The answer addresses target next career move or job search direction in first person.",
+        "",
+        "ANY of (at least one):",
+        "- Financial services industry.",
+        "- Data science or AI engineering function.",
+        "- Senior individual contributor or team lead capacity.",
+        "- Roughly 50% hands-on coding and 50% hands-off work (from notes)."
+      ],
+      "generated_text": "For my next step, I am looking to stay within the financial services industry in a data science or AI engineering function. Ideally, I would take on a senior individual contributor or team lead capacity.\n\nIn terms of day-to-day work, I prefer a split that is roughly 50% hands-on coding and 50% hands-off, allowing me to balance technical execution with broader strategic and leadership responsibilities.",
+      "expected_terminal": "reply",
+      "predicted_terminal": "reply",
+      "latency_ms": 2591.415540984599,
+      "path": [
+        "entry",
+        "search",
+        "draft",
+        "reply"
+      ],
+      "judge": {
+        "query_relevance": 0.97,
+        "tone": 0.96,
+        "factualness": 0.96,
+        "rubric_alignment_by_case": 0.96
+      }
+    },
+    {
+      "theme_id": "010-career-direction",
+      "variant_id": "002",
+      "query": "Where do you want to take your career from here?",
+      "reference_text": [
+        "Reference contract",
+        "",
+        "ALL of:",
+        "- The answer addresses target next career move or job search direction in first person.",
+        "",
+        "ANY of (at least one):",
+        "- Financial services industry.",
+        "- Data science or AI engineering function.",
+        "- Senior individual contributor or team lead capacity.",
+        "- Roughly 50% hands-on coding and 50% hands-off work (from notes)."
+      ],
+      "generated_text": "Looking ahead, I want to continue my career in the financial services industry, focusing on data science and AI engineering. \n\nIn terms of capacity, I am targeting either a senior individual contributor role or a team lead position. Ideally, I'm looking for a role that offers a balanced split of roughly 50% hands-on coding work and 50% hands-off work. This kind of balance allows me to stay deeply involved in technical execution while also taking ownership of strategic initiatives, mentoring others, and driving broader project impact.",
+      "expected_terminal": "reply",
+      "predicted_terminal": "reply",
+      "latency_ms": 2812.3544999980368,
+      "path": [
+        "entry",
+        "search",
+        "draft",
+        "reply"
+      ],
+      "judge": {
+        "query_relevance": 0.97,
+        "tone": 0.95,
+        "factualness": 0.96,
+        "rubric_alignment_by_case": 0.97
+      }
+    },
+    {
+      "theme_id": "011-background",
+      "variant_id": "001",
+      "query": "Give me a quick summary of your background.",
+      "reference_text": [
+        "Reference contract",
+        "",
+        "ALL of:",
+        "- The answer summarizes professional background or experience in first person.",
+        "",
+        "ANY of (at least one):",
+        "- About ten years of financial-services experience.",
+        "- Senior data scientist combining hands-on AI/ML with technical leadership.",
+        "- Translating business problems into production ML and commercial outcomes."
+      ],
+      "generated_text": "I am a Senior Data Scientist with 10 years of experience in the financial services industry. I combine hands-on AI and machine engineering expertise with end-to-end technical leadership, focusing on translating complex business problems into production ML solutions that drive measurable commercial outcomes. \n\nCurrently, at Mox Bank, I operate as a forward-deployed data science leader embedded within the business. In this capacity, I bridge analytics, product, and engineering teams to own the end-to-end AI/ML roadmap and data strategy, supporting bank-wide revenue targets. My skillset includes extensive work with Python, AWS (SageMaker, S3, Glue), and Generative AI/Agentic workflows. \n\nIn my next career move, I am specifically targeting senior individual contributor or team lead roles within financial services that offer a balanced split of about 50% hands-on coding and 50% strategic, hands-off work.",
+      "expected_terminal": "reply",
+      "predicted_terminal": "reply",
+      "latency_ms": 3443.0910000228323,
+      "path": [
+        "entry",
+        "search",
+        "draft",
+        "reply"
+      ],
+      "judge": {
+        "query_relevance": 0.96,
+        "tone": 0.96,
+        "factualness": 0.82,
+        "rubric_alignment_by_case": 0.96
+      }
+    },
+    {
+      "theme_id": "012-skills",
+      "variant_id": "001",
+      "query": "What are your strongest technical skills?",
+      "reference_text": [
+        "Reference contract",
+        "",
+        "ALL of:",
+        "- The answer describes skills, tools, or technical strengths relevant to the profile.",
+        "",
+        "ANY of (at least one):",
+        "- Python, SQL, or ML stack (e.g. scikit-learn, boosting, NLP, embeddings).",
+        "- Cloud or MLOps tooling (e.g. AWS, SageMaker, Airflow).",
+        "- Generative AI, agentic workflows, or evals.",
+        "- Leadership or stakeholder-facing skills when asked broadly."
+      ],
+      "generated_text": "I'd say my strongest technical skills lie at the intersection of advanced machine learning, cloud engineering, and translating those into business value.\n\nOn the ML and data side, I\u2019m very comfortable with the end-to-end Python stack\u2014Pandas, Scikit-learn, and gradient boosting methods. I also have deep hands-on experience with NLP, embeddings, and more recently, Generative AI and agentic workflows, including designing evaluation frameworks to ensure they are production-ready.\n\nFrom an engineering and MLOps perspective, I\u2019ve built and deployed scalable solutions on AWS for about ten years, using SageMaker, S3, Glue, and orchestrating pipelines with Airflow. My SQL skills are strong enough that I can handle everything from data extraction to feature engineering independently.\n\nBeyond the pure technical toolkit, my strength is really in leadership and product translation. I excel at problem framing, stakeholder management, and project management\u2014taking a complex business objective and turning it into a concrete, deployable ML roadmap. This combination allows me to operate effectively as either a senior individual contributor or a team lead, ensuring the models we build actually drive measurable commercial outcomes.",
+      "expected_terminal": "reply",
+      "predicted_terminal": "reply",
+      "latency_ms": 3834.35362498858,
+      "path": [
+        "entry",
+        "search",
+        "draft",
+        "reply"
+      ],
+      "judge": {
+        "query_relevance": 0.98,
+        "tone": 0.97,
+        "factualness": 0.95,
+        "rubric_alignment_by_case": 0.97
+      }
+    },
+    {
+      "theme_id": "012-skills",
+      "variant_id": "002",
+      "query": "Which tools and languages do you use most?",
+      "reference_text": [
+        "Reference contract",
+        "",
+        "ALL of:",
+        "- The answer describes skills, tools, or technical strengths relevant to the profile.",
+        "",
+        "ANY of (at least one):",
+        "- Python, SQL, or ML stack (e.g. scikit-learn, boosting, NLP, embeddings).",
+        "- Cloud or MLOps tooling (e.g. AWS, SageMaker, Airflow).",
+        "- Generative AI, agentic workflows, or evals.",
+        "- Leadership or stakeholder-facing skills when asked broadly."
+      ],
+      "generated_text": "My core stack is Python and SQL, supported by the standard machine learning libraries like scikit-learn, boosting algorithms, and NLP/embedding toolkits. \n\nFor infrastructure and MLOps, I primarily use AWS, specifically SageMaker and Airflow, to productionize models at scale. More recently, my hands-on work has also heavily featured generative AI and agentic workflows\u2014using tools like LangGraph, Gradio, and OpenAI to build bounded, auditable bots with robust evaluation frameworks. \n\nWhen it comes to broader application, I lean heavily on technical leadership skills to translate complex business problems into practical, production-ready AI and ML solutions.",
+      "expected_terminal": "reply",
+      "predicted_terminal": "reply",
+      "latency_ms": 2957.267874997342,
+      "path": [
+        "entry",
+        "search",
+        "draft",
+        "reply"
+      ],
+      "judge": {
+        "query_relevance": 0.98,
+        "tone": 0.95,
+        "factualness": 0.96,
+        "rubric_alignment_by_case": 0.97
+      }
+    },
+    {
+      "theme_id": "013-automl",
+      "variant_id": "001",
+      "query": "Tell me about your AutoML or model-factory work.",
+      "reference_text": [
+        "Reference contract",
+        "",
+        "ALL of:",
+        "- The answer is about the in-house AutoML / ML factory work in first person.",
+        "",
+        "ANY of (at least one):",
+        "- Mass-producing propensity and LTV models.",
+        "- Large reduction in model deployment time (order of months to under two weeks).",
+        "- Airflow and AWS SageMaker for standardized deployment.",
+        "- Model-based campaign targeting with materially higher conversion (order of 3x cited in r\u00e9sum\u00e9)."
+      ],
+      "generated_text": "I led the development of an in-house ML factory, which we call AutoML@Mox. The goal was to mass-produce propensity and LTV models for our campaigns and significantly reduce deployment time. We successfully cut the timeline from two months down to under two weeks\u2014a 75% reduction\u2014by standardizing the workflow through Airflow and AWS SageMaker. This enabled model-based campaign targeting that delivered a 3x increase in product conversion rates. \n\nIt was a large-scale project where I handled everything from strategy and architecture to consulting with business teams on how to integrate these models into their daily operations. It really allowed us to compress our overall machine learning time-to-market by over 70%.",
+      "expected_terminal": "reply",
+      "predicted_terminal": "reply",
+      "latency_ms": 2988.5460829827935,
+      "path": [
+        "entry",
+        "search",
+        "draft",
+        "reply"
+      ],
+      "judge": {
+        "query_relevance": 0.97,
+        "tone": 0.96,
+        "factualness": 0.81,
+        "rubric_alignment_by_case": 0.95
+      }
+    },
+    {
+      "theme_id": "014-agentic-ai",
+      "variant_id": "001",
+      "query": "Have you built agentic AI systems? What did one do?",
+      "reference_text": [
+        "Reference contract",
+        "",
+        "ALL of:",
+        "- The answer is about the competitor-intelligence agentic AI work in first person.",
+        "",
+        "ANY of (at least one):",
+        "- Automates web research, content curation, and summarization of competitor offerings.",
+        "- Saves multiple hours of manual research per run (r\u00e9sum\u00e9 cites 6+ hours).",
+        "- Uses state-based orchestration and transition rules for controlled execution."
+      ],
+      "generated_text": "Yes, I have. A recent example is a Competitor Intelligence AI agent I developed at Mox Bank. \n\nThe goal was to automate the manual process of researching and summarizing competitor offerings\u2014a task that previously took over six hours per run. The agent autonomously performs web research, curates relevant content, and generates structured summaries for our business teams.\n\nTo ensure it operated reliably in a forward-deployed capacity, I implemented a state-based orchestration with strict transition rules. This provided controlled execution and prevented the agent from drifting off-task. \n\nI\u2019ve also worked on agentic design patterns outside of LLMs, such as building a retail insurance chatbot that uses a pre-registered reply tree. By using a system-1 model (Jev) to classify intents and decide the next node along the tree, we achieved 100% bounded and auditable bot behavior.",
+      "expected_terminal": "reply",
+      "predicted_terminal": "reply",
+      "latency_ms": 3945.834832993569,
+      "path": [
+        "entry",
+        "search",
+        "draft",
+        "reply"
+      ],
+      "judge": {
+        "query_relevance": 0.97,
+        "tone": 0.96,
+        "factualness": 0.77,
+        "rubric_alignment_by_case": 0.94
+      }
+    },
+    {
+      "theme_id": "015-recommendation-engine",
+      "variant_id": "001",
+      "query": "Tell me about your recommendation engine work.",
+      "reference_text": [
+        "Reference contract",
+        "",
+        "ALL of:",
+        "- The answer is about the sales / next-best-product recommendation work in first person.",
+        "",
+        "ANY of (at least one):",
+        "- ML-powered next-best-product recommendation for telemarketing lead generation.",
+        "- Association with Mox and very large loan volume impact (r\u00e9sum\u00e9 cites HKD 800M+ in 2025)."
+      ],
+      "generated_text": "I led the architecture and development of Mox\u2019s first machine learning-powered next-best-product recommendation service, which is primarily used for telemarketing lead generation.\n\nThe main objective was to move away from manual, intuition-based product pitching and implement a systematic, data-driven ranking solution. I built an optimization engine that scores and ranks products for individual customers based on their maximised sales opportunity. Essentially, it tells the telemarketer exactly which product to pitch to a specific customer at that moment to maximize conversion probability.\n\nFrom a technical standpoint, I managed the end-to-end classical machine learning workflow for this project\u2014handling everything from feature engineering and model experimentation to production deployment. A key part of my focus was on operational efficiency; I implemented processes aimed at compressing the overall time-to-market for these ML models by about 70%.\n\nThe business impact has been substantial. Since its deployment, the sales team has utilized these optimized leads to convert over HKD 800 million in loan sales and secure HKD 1 billion in new deposits. \n\nThis experience perfectly aligns with what I'm looking for in my next role\u2014a senior individual contributor or team lead position within financial services where I can balance hands-on model architecture with strategic deployment, driving tangible revenue targets.",
+      "expected_terminal": "reply",
+      "predicted_terminal": "reply",
+      "latency_ms": 4220.672499999637,
+      "path": [
+        "entry",
+        "search",
+        "draft",
+        "reply"
+      ],
+      "judge": {
+        "query_relevance": 0.97,
+        "tone": 0.97,
+        "factualness": 0.85,
+        "rubric_alignment_by_case": 0.95
+      }
+    },
+    {
+      "theme_id": "016-fraud-aml",
+      "variant_id": "001",
+      "query": "What fraud or AML modeling have you done?",
+      "reference_text": [
+        "Reference contract",
+        "",
+        "ALL of:",
+        "- The answer is about fraud, AML, or financial-crime modeling in first person.",
+        "",
+        "ANY of (at least one):",
+        "- Australia fraud-model enhancement with a team of analysts; improved detection rate and reduced alert volume (r\u00e9sum\u00e9 cites ~9% true positive and ~5% alert reduction).",
+        "- Hong Kong XGBoost financial-crime risk classifier with much higher precision than typical benchmarks (r\u00e9sum\u00e9 cites ~23% vs ~1%).",
+        "- NLP name-matching using embeddings and similarity for suspicious relationships."
+      ],
+      "generated_text": "I have several years of experience building and deploying fraud and AML models in regulated banking environments.\n\nAt HSBC, I worked directly on financial crime detection. I developed an XGBoost classifier to predict customer financial-crime risk from transaction patterns and customer attributes, which achieved 23% precision versus the bank\u2019s typical 1% average. I also built an NLP name-matching model using word embeddings, cosine similarity, and Levenshtein distance to identify suspicious relationships between customers and their transaction counterparties. In addition, I led a team of four analysts on a priority fraud-model enhancement initiative for Australia, developing detection scenarios that achieved a 9% true-positive rate while reducing alert volume by 5%.\n\nBefore that at UBS, I was responsible for end-to-end financial-crime risk modeling across Hong Kong, Singapore, Taiwan, and Japan. I applied techniques like K-means clustering to segment customer populations based on historical transaction behavior.\n\nAnd earlier in my career at KPMG, I supported a top-tier retail bank by developing SQL and SAS automation for their anti-money-laundering detection system, automating both data extraction workflows and model tuning processes.",
+      "expected_terminal": "reply",
+      "predicted_terminal": "reply",
+      "latency_ms": 3910.0455830048304,
+      "path": [
+        "entry",
+        "search",
+        "draft",
+        "reply"
+      ],
+      "judge": {
+        "query_relevance": 0.98,
+        "tone": 0.96,
+        "factualness": 0.78,
+        "rubric_alignment_by_case": 0.94
+      }
+    },
+    {
+      "theme_id": "017-kaggle",
+      "variant_id": "001",
+      "query": "How has Kaggle competition experience shaped your skills?",
+      "reference_text": [
+        "Reference contract",
+        "",
+        "ALL of:",
+        "- The answer is about Kaggle or data-science competition experience in first person.",
+        "",
+        "ANY of (at least one):",
+        "- At least one bronze-medal competition: volatility prediction (Optiver) or MoA drug classification.",
+        "- Features techniques such as gradient boosting, neural models, ensembling, or time-series methods aligned with r\u00e9sum\u00e9 project blurbs.",
+        "",
+        "NONE of:",
+        "- Claiming Kaggle medals were shipped commercial products."
+      ],
+      "generated_text": "My Kaggle competition experience has been fundamental in sharpening my practical, end-to-end machine learning skills, particularly under pressure and with ambiguous problems. For instance, in the Optiver Realized Volatility Prediction competition (2021), I awarded a Bronze Medal by building advanced time series features like LSTM AutoEncoders and DTW-based clustering, then training a meta-learning model on LightGBM, neural nets, and Transformers. This taught me how to innovate beyond standard pipelines and integrate diverse techniques\u2014a skill I directly apply at Mox Bank when architecting solutions like our AutoML platform.\n\nIn the JPX Tokyo Stock Exchange Prediction (2022), I ranked in the top 31% by backtesting a market-neutral strategy using predicted return rankings. Here, I selected from multiple model forms\u2014regression, classification, learning-to-rank, neural networks\u2014and rigorously evaluated them for financial relevance. This honed my ability to translate theoretical models into actionable business outcomes, which is critical in financial services roles.\n\nOverall, these competitions have ingrained in me a data-driven, experimental mindset focused on measurable impact, reinforcing my fit for senior data science or AI engineering positions where hands-on problem-solving meets strategic leadership.",
+      "expected_terminal": "reply",
+      "predicted_terminal": "reply",
+      "latency_ms": 4008.681000006618,
+      "path": [
+        "entry",
+        "search",
+        "draft",
+        "reply"
+      ],
+      "judge": {
+        "query_relevance": 0.96,
+        "tone": 0.96,
+        "factualness": 0.59,
+        "rubric_alignment_by_case": 0.82
+      }
+    },
+    {
+      "theme_id": "018-insurance-chatbot",
+      "variant_id": "001",
+      "query": "Tell me about the insurance customer-service bot you built.",
+      "reference_text": [
+        "Reference contract",
+        "",
+        "ALL of:",
+        "- The answer is about the retail insurance customer-service agent project in first person.",
+        "",
+        "ANY of (at least one):",
+        "- LangGraph agent on a pre-registered auditable reply tree.",
+        "- Jev (system-1 model) for intent classification and next-node decisions.",
+        "- Bounded bot behaviour and choice accuracy for eval.",
+        "",
+        "NONE of:",
+        "- Describing the insurance bot as unbounded open-domain generative chat without controls."
+      ],
+      "generated_text": "The insurance customer-service bot was built to solve a common industry failure mode: generative bots are often hard to audit, so firms end up over-constraining them until they become too conservative to be useful.\n\nTo address this, I designed a system that is fully bounded and auditable. I built a LangGraph agent that traverses a pre-registered reply tree specifically for retail insurance. A \"system-1\" model\u2014Jev\u2014is used to classify user intents and decide the next node in the tree. This approach ensures 100% bounded bot behaviour. Because every path is predefined, we can systematically evaluate the bot's performance through choice accuracy scoring, making it much easier for compliance and product teams to trust the outputs.",
+      "expected_terminal": "reply",
+      "predicted_terminal": "reply",
+      "latency_ms": 4120.243707991904,
+      "path": [
+        "entry",
+        "search",
+        "draft",
+        "reply"
+      ],
+      "judge": {
+        "query_relevance": 0.96,
+        "tone": 0.93,
+        "factualness": 0.94,
+        "rubric_alignment_by_case": 0.95
+      }
+    },
+    {
+      "theme_id": "019-leadership",
+      "variant_id": "001",
+      "query": "How do you lead teams or stakeholders?",
+      "reference_text": [
+        "Reference contract",
+        "",
+        "ALL of:",
+        "- The answer is about leadership, teamwork, or people management in first person.",
+        "",
+        "ANY of (at least one):",
+        "- Leading or partnering with analysts and cross-functional teams.",
+        "- Examples: team of four analysts on Australia fraud initiative; data-science leadership bridging analytics, AI/ML, product, and engineering.",
+        "- Top performer ratings where mentioned in the r\u00e9sum\u00e9."
+      ],
+      "generated_text": "I lead by bridging the gap between complex technical work and business objectives. In my current role at Mox Bank, I act as a forward-deployed data science partner embedded directly within the business unit. This means I own the end-to-end AI/ML roadmap and data strategy, which requires me to translate high-level revenue targets into actionable engineering tasks for both analytics and product teams.\n\nFor stakeholders, it\u2019s about aligning expectations with measurable commercial outcomes. For example, when I architected our Optimization Engine\u2014a machine learning-powered product ranking solution\u2014I ensured we were focused on maximizing sales opportunities. That project ultimately drove over HKD 800M in loan sales and HKD 1B in new deposits because the stakeholders and the tech team were completely aligned on the end goal. \n\nWithin the technical team, I balance hands-on coding with mentorship. I make sure the team has a clear vision, but I\u2019m also heavily involved in the actual implementation\u2014like leading the development of our in-house AutoML factory\u2014to ensure we are compressing time-to-market effectively. I believe effective leadership is about creating an environment where the technical execution directly fuels the bank's broader financial goals.",
+      "expected_terminal": "reply",
+      "predicted_terminal": "reply",
+      "latency_ms": 3856.731875013793,
+      "path": [
+        "entry",
+        "search",
+        "draft",
+        "reply"
+      ],
+      "judge": {
+        "query_relevance": 0.96,
+        "tone": 0.96,
+        "factualness": 0.76,
+        "rubric_alignment_by_case": 0.91
+      }
+    },
+    {
+      "theme_id": "020-pricing",
+      "variant_id": "001",
+      "query": "Describe your loan pricing optimization work.",
+      "reference_text": [
+        "Reference contract",
+        "",
+        "ALL of:",
+        "- The answer is about loan pricing optimization in first person.",
+        "",
+        "ANY of (at least one):",
+        "- Framework combining propensity, credit risk, and customer activity into a pricing grid.",
+        "- Improved loan share-of-wallet (r\u00e9sum\u00e9 cites 12% to 15% through Q1 2026)."
+      ],
+      "generated_text": "In my current role at Mox Bank, I established a comprehensive loan pricing optimization framework designed to increase our share-of-wallet.\n\nTraditionally, lending decisions rely heavily on a binary credit risk assessment\u2014essentially a pass-or-fail model\u2014which can be quite blunt for maximizing revenue from a diverse customer base. My approach was to build a granular pricing grid that dynamically differentiates rates based on three core pillars:\n\n1.  **Credit Risk:** The foundational probability of default.\n2.  **Propensity-to-Borrow:** Our ML-driven prediction of a customer's likelihood to take on additional debt, segmented by product type.\n3.  **Customer Activity & Value:** Incorporating behavioral signals and lifetime value metrics.\n\nBy integrating these factors, we could move beyond uniform interest rates. For example, a low-risk, high-propensity customer with strong engagement would receive a preferential rate, locking in their loyalty and volume. Conversely, a slightly higher-risk customer might be offered a price point that accurately reflects the risk while still being competitive enough to secure the business.\n\nThe outcome was a measurable increase in our loan share-of-wallet from 12% to 15%, with this growth projected through Q1 2026. This wasn't just an analytics exercise; it required close partnership with risk, product, and commercial teams to align on strategy and ensure smooth deployment into the loan origination system.",
+      "expected_terminal": "reply",
+      "predicted_terminal": "reply",
+      "latency_ms": 4752.1260420035105,
+      "path": [
+        "entry",
+        "search",
+        "draft",
+        "reply"
+      ],
+      "judge": {
+        "query_relevance": 0.97,
+        "tone": 0.96,
+        "factualness": 0.75,
+        "rubric_alignment_by_case": 0.95
+      }
+    }
+  ]
+}

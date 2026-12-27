@@ -1,0 +1,50 @@
+# macOS
+.DS_Store
+
+# Packaged snapshot of tracked files
+*.zip
+
+# Any file or directory whose name contains "cache"
+*cache*
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environment and secrets
+.venv/
+.env
+.env.*
+!.env.example
+
+# Generated index, GitHub checkouts, and local personal context files.
+context/vector.sqlite
+!context/vector.example.sqlite
+context/github/
+context/linkedin.pdf
+context/resume.docx
+
+# Local maintainer scripts for refreshing vector.example.sqlite (not in repo).
+src/ama_bot/retrieval/example_vector_db.py
+tests/test_example_vector_db.py
+
+# Local Cursor/AGY config and scratch notes
+.cursor/
+.agents/
+/*.docx
+scratchpad/
+
+# Per-run logs. The directory stays tracked via logs/.gitkeep.
+logs/*
+!logs/.gitkeep
+!logs/example.log
+
+# Eval run artifacts. The directory stays tracked via evals/results/.gitkeep.
+src/ama_bot/evals/results/*
+!src/ama_bot/evals/results/.gitkeep
+!src/ama_bot/evals/results/example.json
+!src/ama_bot/evals/results/example.md

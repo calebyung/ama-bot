@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ama-bot"
+version = "0.0.0"
+description = "AMA bot."
+requires-python = ">=3.11"
+dependencies = [
+    "langgraph==1.2.20",
+    "typesafe-sdk==0.7.5",
+    "numpy==2.5.5",
+    "openai==3.57.0",
+    "python-docx==1.2.0",
+    "pymupdf==2.1",
+    "gradio==6.32.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==9.1.1",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"ama_bot.evals" = ["cases.json"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = ["--import-mode=importlib"]

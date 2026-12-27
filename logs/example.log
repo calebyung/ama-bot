@@ -1,0 +1,208 @@
+2026-11-22 20:20:27 INFO ama_bot.log: logging configured path=logs/example.log
+2026-11-22 20:20:27 INFO ama_bot.session: session start mode=skip-build-vector-db notes=context/notes.md resume=context/resume.docx linkedin=context/linkedin.pdf github_urls=context/github_urls.txt vector_db=context/vector.sqlite github_dir=context/github
+2026-11-22 20:20:27 INFO ama_bot.session: loaded notes file=notes.md chars=231
+2026-11-22 20:20:27 INFO ama_bot.session: github urls count=4
+2026-11-22 20:20:27 INFO ama_bot.retrieval.read.github: github skip url=https://github.com/calebyung/NLP-10-K-10-Q-Alpha-Research destination=context/github/NLP-10-K-10-Q-Alpha-Research
+2026-11-22 20:20:27 INFO ama_bot.retrieval.read.github: github skip url=https://github.com/calebyung/Mechanisms-of-Action-MoA-Prediction destination=context/github/Mechanisms-of-Action-MoA-Prediction
+2026-11-22 20:20:27 INFO ama_bot.retrieval.read.github: github skip url=https://github.com/calebyung/JPX-Tokyo-Stock-Exchange-Prediction destination=context/github/JPX-Tokyo-Stock-Exchange-Prediction
+2026-11-22 20:20:27 INFO ama_bot.retrieval.read.github: github skip url=https://github.com/calebyung/Optiver-Realized-Volatility-Prediction destination=context/github/Optiver-Realized-Volatility-Prediction
+2026-11-22 20:20:27 INFO ama_bot.session: vector db build skipped file=context/vector.sqlite
+2026-11-22 20:20:27 INFO ama_bot.frontend.cli: gradio launch
+2026-11-22 20:20:48 INFO ama_bot.frontend.gradio_app: user turn received chars=26
+2026-11-22 20:20:48 INFO ama_bot.session: turn started turns=1
+2026-11-22 20:20:48 INFO ama_bot.graph: node entered node=entry
+2026-11-22 20:20:48 INFO ama_bot.model_api.calls: call choose model=jev-1.14.0 question=intent
+2026-11-22 20:20:49 INFO ama_bot.model_api.calls: call choose returned label=relevant
+2026-11-22 20:20:49 INFO ama_bot.graph: choice node=entry label=relevant
+2026-11-22 20:20:49 INFO ama_bot.graph: node entered node=search
+2026-11-22 20:20:49 INFO ama_bot.model_api.calls: call embed model=qwen3.7-text-embedding batch=1
+2026-11-22 20:20:49 INFO ama_bot.model_api.calls: call embed returned vectors=1
+2026-11-22 20:20:49 INFO ama_bot.model_api.calls: call score model=jev-1.14.0 questions=12
+2026-11-22 20:20:50 INFO ama_bot.model_api.calls: call score returned count=12
+2026-11-22 20:20:50 INFO ama_bot.model_api.calls: call choose model=jev-1.14.0 question=search-next
+2026-11-22 20:20:50 INFO ama_bot.model_api.calls: call choose returned label=draft
+2026-11-22 20:20:50 INFO ama_bot.graph: choice node=search label=draft visit_count=1
+2026-11-22 20:20:50 INFO ama_bot.graph: node entered node=draft
+2026-11-22 20:20:50 INFO ama_bot.model_api.calls: call complete model=qwen-plus-character prompt_chars=6152
+2026-11-22 20:20:53 INFO ama_bot.model_api.calls: call complete returned chars=1459
+2026-11-22 20:20:53 INFO ama_bot.model_api.calls: call score_and_choose model=jev-1.14.0 question=draft-next
+2026-11-22 20:20:54 INFO ama_bot.model_api.calls: call score_and_choose returned label=reply
+2026-11-22 20:20:54 INFO ama_bot.graph: choice node=draft label=reply visit_count=2
+2026-11-22 20:20:54 INFO ama_bot.graph: node entered node=reply
+2026-11-22 20:20:54 INFO ama_bot.session: turn finished terminal=reply latency_ms=5136 reply_chars=1459
+2026-11-22 20:20:54 INFO ama_bot.frontend.gradio_app: reply terminal=reply chars=1459
+2026-11-22 20:21:40 INFO ama_bot.frontend.gradio_app: user turn received chars=59
+2026-11-22 20:21:40 INFO ama_bot.session: turn started turns=3
+2026-11-22 20:21:40 INFO ama_bot.graph: node entered node=entry
+2026-11-22 20:21:40 INFO ama_bot.model_api.calls: call choose model=jev-1.14.0 question=intent
+2026-11-22 20:21:40 INFO ama_bot.model_api.calls: call choose returned label=relevant
+2026-11-22 20:21:40 INFO ama_bot.graph: choice node=entry label=relevant
+2026-11-22 20:21:40 INFO ama_bot.graph: node entered node=search
+2026-11-22 20:21:40 INFO ama_bot.model_api.calls: call embed model=qwen3.7-text-embedding batch=1
+2026-11-22 20:21:40 INFO ama_bot.model_api.calls: call embed returned vectors=1
+2026-11-22 20:21:40 INFO ama_bot.model_api.calls: call score model=jev-1.14.0 questions=12
+2026-11-22 20:21:41 INFO ama_bot.model_api.calls: call score returned count=12
+2026-11-22 20:21:41 INFO ama_bot.model_api.calls: call choose model=jev-1.14.0 question=search-next
+2026-11-22 20:21:41 INFO ama_bot.model_api.calls: call choose returned label=search
+2026-11-22 20:21:41 INFO ama_bot.graph: choice node=search label=search visit_count=1
+2026-11-22 20:21:41 INFO ama_bot.graph: node entered node=search
+2026-11-22 20:21:41 INFO ama_bot.model_api.calls: call score model=jev-1.14.0 questions=12
+2026-11-22 20:21:41 INFO ama_bot.model_api.calls: call score returned count=12
+2026-11-22 20:21:41 INFO ama_bot.model_api.calls: call choose model=jev-1.14.0 question=search-next
+2026-11-22 20:21:42 INFO ama_bot.model_api.calls: call choose returned label=search
+2026-11-22 20:21:42 INFO ama_bot.graph: choice node=search label=search visit_count=2
+2026-11-22 20:21:42 INFO ama_bot.graph: node entered node=search
+2026-11-22 20:21:42 INFO ama_bot.model_api.calls: call score model=jev-1.14.0 questions=12
+2026-11-22 20:21:42 INFO ama_bot.model_api.calls: call score returned count=12
+2026-11-22 20:21:42 INFO ama_bot.model_api.calls: call choose model=jev-1.14.0 question=search-next
+2026-11-22 20:21:42 INFO ama_bot.model_api.calls: call choose returned label=search
+2026-11-22 20:21:42 INFO ama_bot.graph: choice node=search label=search visit_count=3
+2026-11-22 20:21:42 INFO ama_bot.graph: node entered node=search
+2026-11-22 20:21:42 INFO ama_bot.model_api.calls: call score model=jev-1.14.0 questions=12
+2026-11-22 20:21:42 INFO ama_bot.model_api.calls: call score returned count=12
+2026-11-22 20:21:42 INFO ama_bot.graph: route node=search next=exception visit_count=4
+2026-11-22 20:21:42 INFO ama_bot.graph: node entered node=exception
+2026-11-22 20:21:42 INFO ama_bot.session: turn finished terminal=exception latency_ms=2445 reply_chars=76
+2026-11-22 20:21:42 INFO ama_bot.frontend.gradio_app: reply terminal=exception chars=76
+2026-11-22 20:22:46 INFO ama_bot.frontend.gradio_app: user turn received chars=36
+2026-11-22 20:22:46 INFO ama_bot.session: turn started turns=5
+2026-11-22 20:22:46 INFO ama_bot.graph: node entered node=entry
+2026-11-22 20:22:46 INFO ama_bot.model_api.calls: call choose model=jev-1.14.0 question=intent
+2026-11-22 20:22:47 INFO ama_bot.model_api.calls: call choose returned label=relevant
+2026-11-22 20:22:47 INFO ama_bot.graph: choice node=entry label=relevant
+2026-11-22 20:22:47 INFO ama_bot.graph: node entered node=search
+2026-11-22 20:22:47 INFO ama_bot.model_api.calls: call embed model=qwen3.7-text-embedding batch=1
+2026-11-22 20:22:47 INFO ama_bot.model_api.calls: call embed returned vectors=1
+2026-11-22 20:22:47 INFO ama_bot.model_api.calls: call score model=jev-1.14.0 questions=12
+2026-11-22 20:22:47 INFO ama_bot.model_api.calls: call score returned count=12
+2026-11-22 20:22:47 INFO ama_bot.model_api.calls: call choose model=jev-1.14.0 question=search-next
+2026-11-22 20:22:47 INFO ama_bot.model_api.calls: call choose returned label=exception
+2026-11-22 20:22:47 INFO ama_bot.graph: choice node=search label=exception visit_count=1
+2026-11-22 20:22:47 INFO ama_bot.graph: node entered node=exception
+2026-11-22 20:22:47 INFO ama_bot.session: turn finished terminal=exception latency_ms=1017 reply_chars=76
+2026-11-22 20:22:47 INFO ama_bot.frontend.gradio_app: reply terminal=exception chars=76
+2026-11-22 20:23:33 INFO ama_bot.frontend.gradio_app: user turn received chars=19
+2026-11-22 20:23:33 INFO ama_bot.session: turn started turns=7
+2026-11-22 20:23:33 INFO ama_bot.graph: node entered node=entry
+2026-11-22 20:23:33 INFO ama_bot.model_api.calls: call choose model=jev-1.14.0 question=intent
+2026-11-22 20:23:34 INFO ama_bot.model_api.calls: call choose returned label=relevant
+2026-11-22 20:23:34 INFO ama_bot.graph: choice node=entry label=relevant
+2026-11-22 20:23:34 INFO ama_bot.graph: node entered node=search
+2026-11-22 20:23:34 INFO ama_bot.model_api.calls: call embed model=qwen3.7-text-embedding batch=1
+2026-11-22 20:23:34 INFO ama_bot.model_api.calls: call embed returned vectors=1
+2026-11-22 20:23:34 INFO ama_bot.model_api.calls: call score model=jev-1.14.0 questions=12
+2026-11-22 20:23:34 INFO ama_bot.model_api.calls: call score returned count=12
+2026-11-22 20:23:34 INFO ama_bot.model_api.calls: call choose model=jev-1.14.0 question=search-next
+2026-11-22 20:23:34 INFO ama_bot.model_api.calls: call choose returned label=draft
+2026-11-22 20:23:34 INFO ama_bot.graph: choice node=search label=draft visit_count=1
+2026-11-22 20:23:34 INFO ama_bot.graph: node entered node=draft
+2026-11-22 20:23:34 INFO ama_bot.model_api.calls: call complete model=qwen-plus-character prompt_chars=7962
+2026-11-22 20:23:38 INFO ama_bot.model_api.calls: call complete returned chars=1358
+2026-11-22 20:23:38 INFO ama_bot.model_api.calls: call score_and_choose model=jev-1.14.0 question=draft-next
+2026-11-22 20:23:38 INFO ama_bot.model_api.calls: call score_and_choose returned label=reply
+2026-11-22 20:23:38 INFO ama_bot.graph: choice node=draft label=reply visit_count=2
+2026-11-22 20:23:38 INFO ama_bot.graph: node entered node=reply
+2026-11-22 20:23:38 INFO ama_bot.session: turn finished terminal=reply latency_ms=4877 reply_chars=1358
+2026-11-22 20:23:38 INFO ama_bot.frontend.gradio_app: reply terminal=reply chars=1358
+2026-11-22 20:24:00 INFO ama_bot.frontend.gradio_app: user turn received chars=50
+2026-11-22 20:24:00 INFO ama_bot.session: turn started turns=9
+2026-11-22 20:24:00 INFO ama_bot.graph: node entered node=entry
+2026-11-22 20:24:00 INFO ama_bot.model_api.calls: call choose model=jev-1.14.0 question=intent
+2026-11-22 20:24:00 INFO ama_bot.model_api.calls: call choose returned label=relevant
+2026-11-22 20:24:00 INFO ama_bot.graph: choice node=entry label=relevant
+2026-11-22 20:24:00 INFO ama_bot.graph: node entered node=search
+2026-11-22 20:24:00 INFO ama_bot.model_api.calls: call embed model=qwen3.7-text-embedding batch=1
+2026-11-22 20:24:00 INFO ama_bot.model_api.calls: call embed returned vectors=1
+2026-11-22 20:24:00 INFO ama_bot.model_api.calls: call score model=jev-1.14.0 questions=12
+2026-11-22 20:24:00 INFO ama_bot.model_api.calls: call score returned count=12
+2026-11-22 20:24:00 INFO ama_bot.model_api.calls: call choose model=jev-1.14.0 question=search-next
+2026-11-22 20:24:01 INFO ama_bot.model_api.calls: call choose returned label=search
+2026-11-22 20:24:01 INFO ama_bot.graph: choice node=search label=search visit_count=1
+2026-11-22 20:24:01 INFO ama_bot.graph: node entered node=search
+2026-11-22 20:24:01 INFO ama_bot.model_api.calls: call score model=jev-1.14.0 questions=12
+2026-11-22 20:24:01 INFO ama_bot.model_api.calls: call score returned count=12
+2026-11-22 20:24:01 INFO ama_bot.model_api.calls: call choose model=jev-1.14.0 question=search-next
+2026-11-22 20:24:01 INFO ama_bot.model_api.calls: call choose returned label=search
+2026-11-22 20:24:01 INFO ama_bot.graph: choice node=search label=search visit_count=2
+2026-11-22 20:24:01 INFO ama_bot.graph: node entered node=search
+2026-11-22 20:24:01 INFO ama_bot.model_api.calls: call score model=jev-1.14.0 questions=12
+2026-11-22 20:24:01 INFO ama_bot.model_api.calls: call score returned count=12
+2026-11-22 20:24:01 INFO ama_bot.model_api.calls: call choose model=jev-1.14.0 question=search-next
+2026-11-22 20:24:02 INFO ama_bot.model_api.calls: call choose returned label=search
+2026-11-22 20:24:02 INFO ama_bot.graph: choice node=search label=search visit_count=3
+2026-11-22 20:24:02 INFO ama_bot.graph: node entered node=search
+2026-11-22 20:24:02 INFO ama_bot.model_api.calls: call score model=jev-1.14.0 questions=12
+2026-11-22 20:24:02 INFO ama_bot.model_api.calls: call score returned count=12
+2026-11-22 20:24:02 INFO ama_bot.graph: route node=search next=exception visit_count=4
+2026-11-22 20:24:02 INFO ama_bot.graph: node entered node=exception
+2026-11-22 20:24:02 INFO ama_bot.session: turn finished terminal=exception latency_ms=2439 reply_chars=76
+2026-11-22 20:24:02 INFO ama_bot.frontend.gradio_app: reply terminal=exception chars=76
+2026-11-22 20:25:16 INFO ama_bot.frontend.gradio_app: user turn received chars=67
+2026-11-22 20:25:16 INFO ama_bot.session: turn started turns=11
+2026-11-22 20:25:16 INFO ama_bot.graph: node entered node=entry
+2026-11-22 20:25:16 INFO ama_bot.model_api.calls: call choose model=jev-1.14.0 question=intent
+2026-11-22 20:25:17 INFO ama_bot.model_api.calls: call choose returned label=relevant
+2026-11-22 20:25:17 INFO ama_bot.graph: choice node=entry label=relevant
+2026-11-22 20:25:17 INFO ama_bot.graph: node entered node=search
+2026-11-22 20:25:17 INFO ama_bot.model_api.calls: call embed model=qwen3.7-text-embedding batch=1
+2026-11-22 20:25:17 INFO ama_bot.model_api.calls: call embed returned vectors=1
+2026-11-22 20:25:17 INFO ama_bot.model_api.calls: call score model=jev-1.14.0 questions=12
+2026-11-22 20:25:17 INFO ama_bot.model_api.calls: call score returned count=12
+2026-11-22 20:25:17 INFO ama_bot.model_api.calls: call choose model=jev-1.14.0 question=search-next
+2026-11-22 20:25:18 INFO ama_bot.model_api.calls: call choose returned label=draft
+2026-11-22 20:25:18 INFO ama_bot.graph: choice node=search label=draft visit_count=1
+2026-11-22 20:25:18 INFO ama_bot.graph: node entered node=draft
+2026-11-22 20:25:18 INFO ama_bot.model_api.calls: call complete model=qwen-plus-character prompt_chars=9570
+2026-11-22 20:25:20 INFO ama_bot.model_api.calls: call complete returned chars=1189
+2026-11-22 20:25:20 INFO ama_bot.model_api.calls: call score_and_choose model=jev-1.14.0 question=draft-next
+2026-11-22 20:25:21 INFO ama_bot.model_api.calls: call score_and_choose returned label=reply
+2026-11-22 20:25:21 INFO ama_bot.graph: choice node=draft label=reply visit_count=2
+2026-11-22 20:25:21 INFO ama_bot.graph: node entered node=reply
+2026-11-22 20:25:21 INFO ama_bot.session: turn finished terminal=reply latency_ms=4176 reply_chars=1189
+2026-11-22 20:25:21 INFO ama_bot.frontend.gradio_app: reply terminal=reply chars=1189
+2026-11-22 20:26:11 INFO ama_bot.frontend.gradio_app: user turn received chars=116
+2026-11-22 20:26:11 INFO ama_bot.session: turn started turns=13
+2026-11-22 20:26:11 INFO ama_bot.graph: node entered node=entry
+2026-11-22 20:26:11 INFO ama_bot.model_api.calls: call choose model=jev-1.14.0 question=intent
+2026-11-22 20:26:12 INFO ama_bot.model_api.calls: call choose returned label=relevant
+2026-11-22 20:26:12 INFO ama_bot.graph: choice node=entry label=relevant
+2026-11-22 20:26:12 INFO ama_bot.graph: node entered node=search
+2026-11-22 20:26:12 INFO ama_bot.model_api.calls: call embed model=qwen3.7-text-embedding batch=1
+2026-11-22 20:26:12 INFO ama_bot.model_api.calls: call embed returned vectors=1
+2026-11-22 20:26:12 INFO ama_bot.model_api.calls: call score model=jev-1.14.0 questions=12
+2026-11-22 20:26:13 INFO ama_bot.model_api.calls: call score returned count=12
+2026-11-22 20:26:13 INFO ama_bot.model_api.calls: call choose model=jev-1.14.0 question=search-next
+2026-11-22 20:26:13 INFO ama_bot.model_api.calls: call choose returned label=draft
+2026-11-22 20:26:13 INFO ama_bot.graph: choice node=search label=draft visit_count=1
+2026-11-22 20:26:13 INFO ama_bot.graph: node entered node=draft
+2026-11-22 20:26:13 INFO ama_bot.model_api.calls: call complete model=qwen-plus-character prompt_chars=10893
+2026-11-22 20:26:16 INFO ama_bot.model_api.calls: call complete returned chars=1376
+2026-11-22 20:26:16 INFO ama_bot.model_api.calls: call score_and_choose model=jev-1.14.0 question=draft-next
+2026-11-22 20:26:16 INFO ama_bot.model_api.calls: call score_and_choose returned label=reply
+2026-11-22 20:26:16 INFO ama_bot.graph: choice node=draft label=reply visit_count=2
+2026-11-22 20:26:16 INFO ama_bot.graph: node entered node=reply
+2026-11-22 20:26:16 INFO ama_bot.session: turn finished terminal=reply latency_ms=5223 reply_chars=1376
+2026-11-22 20:26:16 INFO ama_bot.frontend.gradio_app: reply terminal=reply chars=1376
+2026-11-22 20:27:36 INFO ama_bot.frontend.gradio_app: user turn received chars=77
+2026-11-22 20:27:36 INFO ama_bot.session: turn started turns=15
+2026-11-22 20:27:36 INFO ama_bot.graph: node entered node=entry
+2026-11-22 20:27:36 INFO ama_bot.model_api.calls: call choose model=jev-1.14.0 question=intent
+2026-11-22 20:27:36 INFO ama_bot.model_api.calls: call choose returned label=relevant
+2026-11-22 20:27:36 INFO ama_bot.graph: choice node=entry label=relevant
+2026-11-22 20:27:36 INFO ama_bot.graph: node entered node=search
+2026-11-22 20:27:36 INFO ama_bot.model_api.calls: call embed model=qwen3.7-text-embedding batch=1
+2026-11-22 20:27:37 INFO ama_bot.model_api.calls: call embed returned vectors=1
+2026-11-22 20:27:37 INFO ama_bot.model_api.calls: call score model=jev-1.14.0 questions=12
+2026-11-22 20:27:37 INFO ama_bot.model_api.calls: call score returned count=12
+2026-11-22 20:27:37 INFO ama_bot.model_api.calls: call choose model=jev-1.14.0 question=search-next
+2026-11-22 20:27:37 INFO ama_bot.model_api.calls: call choose returned label=draft
+2026-11-22 20:27:37 INFO ama_bot.graph: choice node=search label=draft visit_count=1
+2026-11-22 20:27:37 INFO ama_bot.graph: node entered node=draft
+2026-11-22 20:27:37 INFO ama_bot.model_api.calls: call complete model=qwen-plus-character prompt_chars=12367
+2026-11-22 20:27:40 INFO ama_bot.model_api.calls: call complete returned chars=943
+2026-11-22 20:27:40 INFO ama_bot.model_api.calls: call score_and_choose model=jev-1.14.0 question=draft-next
+2026-11-22 20:27:40 INFO ama_bot.model_api.calls: call score_and_choose returned label=reply
+2026-11-22 20:27:40 INFO ama_bot.graph: choice node=draft label=reply visit_count=2
+2026-11-22 20:27:40 INFO ama_bot.graph: node entered node=reply
+2026-11-22 20:27:40 INFO ama_bot.session: turn finished terminal=reply latency_ms=4350 reply_chars=943
+2026-11-22 20:27:40 INFO ama_bot.frontend.gradio_app: reply terminal=reply chars=943

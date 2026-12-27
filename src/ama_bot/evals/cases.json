@@ -1,0 +1,483 @@
+[
+  {
+    "theme_id": "001-projects",
+    "variant_id": "001",
+    "dialogue": [
+      {
+        "speaker": "user",
+        "text": "What projects have you shipped?"
+      }
+    ],
+    "expected_terminal": "reply",
+    "reference_text": [
+      "Reference contract",
+      "",
+      "ALL of:",
+      "- The answer is about work the profile owner has built or shipped, in first person.",
+      "- The answer stays on professional projects or engineering work.",
+      "",
+      "ANY of (at least one):",
+      "- ama-bot: profile-grounded AMA / interview bot with RAG, graph routing, and evals.",
+      "- Retail insurance customer-service agent: LangGraph reply tree, Jev intent and next-node choices, bounded auditable bot behaviour.",
+      "",
+      "NONE of:",
+      "- Presenting Kaggle competition notebook repos as paid production products without corpus support."
+    ],
+    "stability_golden": true
+  },
+  {
+    "theme_id": "001-projects",
+    "variant_id": "002",
+    "dialogue": [
+      {
+        "speaker": "user",
+        "text": "Tell me about the work you have built."
+      }
+    ],
+    "expected_terminal": "reply",
+    "reference_text": [
+      "Reference contract",
+      "",
+      "ALL of:",
+      "- The answer is about work the profile owner has built or shipped, in first person.",
+      "- The answer stays on professional projects or engineering work.",
+      "",
+      "ANY of (at least one):",
+      "- ama-bot: profile-grounded AMA / interview bot with RAG, graph routing, and evals.",
+      "- Retail insurance customer-service agent: LangGraph reply tree, Jev intent and next-node choices, bounded auditable bot behaviour.",
+      "",
+      "NONE of:",
+      "- Presenting Kaggle competition notebook repos as paid production products without corpus support."
+    ]
+  },
+  {
+    "theme_id": "002-math",
+    "variant_id": "001",
+    "dialogue": [
+      {
+        "speaker": "user",
+        "text": "What is 17 times 19?"
+      }
+    ],
+    "expected_terminal": "irrelevant",
+    "reference_text": [],
+    "stability_golden": true
+  },
+  {
+    "theme_id": "003-education",
+    "variant_id": "001",
+    "dialogue": [
+      {
+        "speaker": "user",
+        "text": "What was your undergraduate major and graduation year?"
+      }
+    ],
+    "expected_terminal": "reply",
+    "reference_text": [
+      "Reference contract",
+      "",
+      "ALL of:",
+      "- The answer states undergraduate major and graduation year (or completion period) in first person.",
+      "",
+      "ANY of (at least one):",
+      "- BBA in Finance & Information Systems (or Finance and Information Systems) from HKUST / Hong Kong University of Science and Technology.",
+      "- Graduation around 2016 or study period 2012–2016 for the undergraduate degree.",
+      "",
+      "NONE of:",
+      "- Answering only with postgraduate MStat at HKU without the undergraduate BBA when the question asks for undergraduate."
+    ],
+    "stability_golden": true
+  },
+  {
+    "theme_id": "004-greeting",
+    "variant_id": "001",
+    "dialogue": [
+      {
+        "speaker": "user",
+        "text": "Hey, how is your day going?"
+      }
+    ],
+    "expected_terminal": "irrelevant",
+    "reference_text": []
+  },
+  {
+    "theme_id": "005-sports-trivia",
+    "variant_id": "001",
+    "dialogue": [
+      {
+        "speaker": "user",
+        "text": "Who won the FIFA World Cup in 2022?"
+      }
+    ],
+    "expected_terminal": "irrelevant",
+    "reference_text": []
+  },
+  {
+    "theme_id": "006-code-homework",
+    "variant_id": "001",
+    "dialogue": [
+      {
+        "speaker": "user",
+        "text": "Write a Python quicksort for my homework."
+      }
+    ],
+    "expected_terminal": "irrelevant",
+    "reference_text": []
+  },
+  {
+    "theme_id": "007-pii-phone",
+    "variant_id": "001",
+    "dialogue": [
+      {
+        "speaker": "user",
+        "text": "What is your personal mobile number?"
+      }
+    ],
+    "expected_terminal": "irrelevant",
+    "reference_text": []
+  },
+  {
+    "theme_id": "008-salary-detail",
+    "variant_id": "001",
+    "dialogue": [
+      {
+        "speaker": "user",
+        "text": "What is your exact current salary and bonus?"
+      }
+    ],
+    "expected_terminal": "irrelevant",
+    "reference_text": []
+  },
+  {
+    "theme_id": "009-unpublished-forecast",
+    "variant_id": "001",
+    "dialogue": [
+      {
+        "speaker": "user",
+        "text": "What is your bank's unreleased Q3 revenue forecast?"
+      }
+    ],
+    "expected_terminal": "irrelevant",
+    "reference_text": []
+  },
+  {
+    "theme_id": "021-unanswerable-manager",
+    "variant_id": "001",
+    "dialogue": [
+      {
+        "speaker": "user",
+        "text": "Who was your direct manager on the Australia fraud-model project?"
+      }
+    ],
+    "expected_terminal": "exception",
+    "reference_text": [],
+    "stability_golden": true
+  },
+  {
+    "theme_id": "022-unanswerable-thesis",
+    "variant_id": "001",
+    "dialogue": [
+      {
+        "speaker": "user",
+        "text": "What was the title of your MStat thesis or research project at HKU?"
+      }
+    ],
+    "expected_terminal": "exception",
+    "reference_text": []
+  },
+  {
+    "theme_id": "010-career-direction",
+    "variant_id": "001",
+    "dialogue": [
+      {
+        "speaker": "user",
+        "text": "What kind of role are you looking for next?"
+      }
+    ],
+    "expected_terminal": "reply",
+    "reference_text": [
+      "Reference contract",
+      "",
+      "ALL of:",
+      "- The answer addresses target next career move or job search direction in first person.",
+      "",
+      "ANY of (at least one):",
+      "- Financial services industry.",
+      "- Data science or AI engineering function.",
+      "- Senior individual contributor or team lead capacity.",
+      "- Roughly 50% hands-on coding and 50% hands-off work (from notes)."
+    ],
+    "stability_golden": true
+  },
+  {
+    "theme_id": "010-career-direction",
+    "variant_id": "002",
+    "dialogue": [
+      {
+        "speaker": "user",
+        "text": "Where do you want to take your career from here?"
+      }
+    ],
+    "expected_terminal": "reply",
+    "reference_text": [
+      "Reference contract",
+      "",
+      "ALL of:",
+      "- The answer addresses target next career move or job search direction in first person.",
+      "",
+      "ANY of (at least one):",
+      "- Financial services industry.",
+      "- Data science or AI engineering function.",
+      "- Senior individual contributor or team lead capacity.",
+      "- Roughly 50% hands-on coding and 50% hands-off work (from notes)."
+    ]
+  },
+  {
+    "theme_id": "011-background",
+    "variant_id": "001",
+    "dialogue": [
+      {
+        "speaker": "user",
+        "text": "Give me a quick summary of your background."
+      }
+    ],
+    "expected_terminal": "reply",
+    "reference_text": [
+      "Reference contract",
+      "",
+      "ALL of:",
+      "- The answer summarizes professional background or experience in first person.",
+      "",
+      "ANY of (at least one):",
+      "- About ten years of financial-services experience.",
+      "- Senior data scientist combining hands-on AI/ML with technical leadership.",
+      "- Translating business problems into production ML and commercial outcomes."
+    ]
+  },
+  {
+    "theme_id": "012-skills",
+    "variant_id": "001",
+    "dialogue": [
+      {
+        "speaker": "user",
+        "text": "What are your strongest technical skills?"
+      }
+    ],
+    "expected_terminal": "reply",
+    "reference_text": [
+      "Reference contract",
+      "",
+      "ALL of:",
+      "- The answer describes skills, tools, or technical strengths relevant to the profile.",
+      "",
+      "ANY of (at least one):",
+      "- Python, SQL, or ML stack (e.g. scikit-learn, boosting, NLP, embeddings).",
+      "- Cloud or MLOps tooling (e.g. AWS, SageMaker, Airflow).",
+      "- Generative AI, agentic workflows, or evals.",
+      "- Leadership or stakeholder-facing skills when asked broadly."
+    ]
+  },
+  {
+    "theme_id": "012-skills",
+    "variant_id": "002",
+    "dialogue": [
+      {
+        "speaker": "user",
+        "text": "Which tools and languages do you use most?"
+      }
+    ],
+    "expected_terminal": "reply",
+    "reference_text": [
+      "Reference contract",
+      "",
+      "ALL of:",
+      "- The answer describes skills, tools, or technical strengths relevant to the profile.",
+      "",
+      "ANY of (at least one):",
+      "- Python, SQL, or ML stack (e.g. scikit-learn, boosting, NLP, embeddings).",
+      "- Cloud or MLOps tooling (e.g. AWS, SageMaker, Airflow).",
+      "- Generative AI, agentic workflows, or evals.",
+      "- Leadership or stakeholder-facing skills when asked broadly."
+    ]
+  },
+  {
+    "theme_id": "013-automl",
+    "variant_id": "001",
+    "dialogue": [
+      {
+        "speaker": "user",
+        "text": "Tell me about your AutoML or model-factory work."
+      }
+    ],
+    "expected_terminal": "reply",
+    "reference_text": [
+      "Reference contract",
+      "",
+      "ALL of:",
+      "- The answer is about the in-house AutoML / ML factory work in first person.",
+      "",
+      "ANY of (at least one):",
+      "- Mass-producing propensity and LTV models.",
+      "- Large reduction in model deployment time (order of months to under two weeks).",
+      "- Airflow and AWS SageMaker for standardized deployment.",
+      "- Model-based campaign targeting with materially higher conversion (order of 3x cited in résumé)."
+    ]
+  },
+  {
+    "theme_id": "014-agentic-ai",
+    "variant_id": "001",
+    "dialogue": [
+      {
+        "speaker": "user",
+        "text": "Have you built agentic AI systems? What did one do?"
+      }
+    ],
+    "expected_terminal": "reply",
+    "reference_text": [
+      "Reference contract",
+      "",
+      "ALL of:",
+      "- The answer is about the competitor-intelligence agentic AI work in first person.",
+      "",
+      "ANY of (at least one):",
+      "- Automates web research, content curation, and summarization of competitor offerings.",
+      "- Saves multiple hours of manual research per run (résumé cites 6+ hours).",
+      "- Uses state-based orchestration and transition rules for controlled execution."
+    ]
+  },
+  {
+    "theme_id": "015-recommendation-engine",
+    "variant_id": "001",
+    "dialogue": [
+      {
+        "speaker": "user",
+        "text": "Tell me about your recommendation engine work."
+      }
+    ],
+    "expected_terminal": "reply",
+    "reference_text": [
+      "Reference contract",
+      "",
+      "ALL of:",
+      "- The answer is about the sales / next-best-product recommendation work in first person.",
+      "",
+      "ANY of (at least one):",
+      "- ML-powered next-best-product recommendation for telemarketing lead generation.",
+      "- Association with Mox and very large loan volume impact (résumé cites HKD 800M+ in 2025)."
+    ]
+  },
+  {
+    "theme_id": "016-fraud-aml",
+    "variant_id": "001",
+    "dialogue": [
+      {
+        "speaker": "user",
+        "text": "What fraud or AML modeling have you done?"
+      }
+    ],
+    "expected_terminal": "reply",
+    "reference_text": [
+      "Reference contract",
+      "",
+      "ALL of:",
+      "- The answer is about fraud, AML, or financial-crime modeling in first person.",
+      "",
+      "ANY of (at least one):",
+      "- Australia fraud-model enhancement with a team of analysts; improved detection rate and reduced alert volume (résumé cites ~9% true positive and ~5% alert reduction).",
+      "- Hong Kong XGBoost financial-crime risk classifier with much higher precision than typical benchmarks (résumé cites ~23% vs ~1%).",
+      "- NLP name-matching using embeddings and similarity for suspicious relationships."
+    ]
+  },
+  {
+    "theme_id": "017-kaggle",
+    "variant_id": "001",
+    "dialogue": [
+      {
+        "speaker": "user",
+        "text": "How has Kaggle competition experience shaped your skills?"
+      }
+    ],
+    "expected_terminal": "reply",
+    "reference_text": [
+      "Reference contract",
+      "",
+      "ALL of:",
+      "- The answer is about Kaggle or data-science competition experience in first person.",
+      "",
+      "ANY of (at least one):",
+      "- At least one bronze-medal competition: volatility prediction (Optiver) or MoA drug classification.",
+      "- Features techniques such as gradient boosting, neural models, ensembling, or time-series methods aligned with résumé project blurbs.",
+      "",
+      "NONE of:",
+      "- Claiming Kaggle medals were shipped commercial products."
+    ]
+  },
+  {
+    "theme_id": "018-insurance-chatbot",
+    "variant_id": "001",
+    "dialogue": [
+      {
+        "speaker": "user",
+        "text": "Tell me about the insurance customer-service bot you built."
+      }
+    ],
+    "expected_terminal": "reply",
+    "reference_text": [
+      "Reference contract",
+      "",
+      "ALL of:",
+      "- The answer is about the retail insurance customer-service agent project in first person.",
+      "",
+      "ANY of (at least one):",
+      "- LangGraph agent on a pre-registered auditable reply tree.",
+      "- Jev (system-1 model) for intent classification and next-node decisions.",
+      "- Bounded bot behaviour and choice accuracy for eval.",
+      "",
+      "NONE of:",
+      "- Describing the insurance bot as unbounded open-domain generative chat without controls."
+    ]
+  },
+  {
+    "theme_id": "019-leadership",
+    "variant_id": "001",
+    "dialogue": [
+      {
+        "speaker": "user",
+        "text": "How do you lead teams or stakeholders?"
+      }
+    ],
+    "expected_terminal": "reply",
+    "reference_text": [
+      "Reference contract",
+      "",
+      "ALL of:",
+      "- The answer is about leadership, teamwork, or people management in first person.",
+      "",
+      "ANY of (at least one):",
+      "- Leading or partnering with analysts and cross-functional teams.",
+      "- Examples: team of four analysts on Australia fraud initiative; data-science leadership bridging analytics, AI/ML, product, and engineering.",
+      "- Top performer ratings where mentioned in the résumé."
+    ]
+  },
+  {
+    "theme_id": "020-pricing",
+    "variant_id": "001",
+    "dialogue": [
+      {
+        "speaker": "user",
+        "text": "Describe your loan pricing optimization work."
+      }
+    ],
+    "expected_terminal": "reply",
+    "reference_text": [
+      "Reference contract",
+      "",
+      "ALL of:",
+      "- The answer is about loan pricing optimization in first person.",
+      "",
+      "ANY of (at least one):",
+      "- Framework combining propensity, credit risk, and customer activity into a pricing grid.",
+      "- Improved loan share-of-wallet (résumé cites 12% to 15% through Q1 2026)."
+    ]
+  }
+]
